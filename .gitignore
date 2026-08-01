@@ -1,0 +1,16 @@
+# Vivado
+*.jou
+*.log
+*.str
+.Xil/
+vivado_*.backup.*
+*.dcp
+*.bit
+*.ltx
+impl_1/
+synth_1/
+# ModelSim
+transcript
+work/
+vsim.wlf
+*.vcd
